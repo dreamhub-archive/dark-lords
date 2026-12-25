@@ -18,7 +18,7 @@ Fishing and mining dominate the source over everything else — "you catch a fis
 | **Contents** | 20 source files · 1 map · 12 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/dark-lords
+https://atomixentertainment.org/dark-lords
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
